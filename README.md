@@ -1,2 +1,2 @@
 
-# angelacnzhou.github.io
+# everythingmag.com
