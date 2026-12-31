@@ -1,2 +1,2 @@
 
-# everythingmag.com
+# everythingmag.github.io
